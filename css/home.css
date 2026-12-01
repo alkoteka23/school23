@@ -1,0 +1,82 @@
+/* ===== ГЛАВНАЯ: сетка карточек (js/home.js) ===== */
+.hm-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:16px}
+.hm-col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.hm-card{background:#fff;border:1px solid #eadfd3;border-radius:22px;padding:22px 24px;box-shadow:0 4px 16px rgba(78,15,26,.05)}
+.hm-h{margin:0 0 14px;font:700 20px/1.2 "PT Serif",Georgia,serif;color:#4E0F1A}
+.hm-load{margin:0;color:#7a6a62;font-size:14px;line-height:1.5}
+.hm-empty{display:flex;align-items:center;gap:16px}
+.hm-empty p{margin:4px 0 12px;color:#7a6a62;font-size:14px}
+.hm-empty b{display:block;margin-bottom:2px}
+.hm-more{display:block;margin:14px 0 0;padding:0;border:0;background:none;color:#C2511F;font:600 14px/1.3 inherit;cursor:pointer;text-align:left}
+.hm-more:hover{text-decoration:underline}
+.hm-card .cbar{height:8px;border-radius:6px;background:#f1e7dc;overflow:hidden}
+.hm-card .cbar i{display:block;height:100%;background:linear-gradient(90deg,#C2511F,#e07a3f);border-radius:6px}
+.hm-card .cbar.big{height:12px}
+.hot{color:#b3261e;font-weight:600}
+
+/* курс в процессе */
+.hm-cur{border-color:#e6c9b4;background:linear-gradient(180deg,#fffaf5,#fff)}
+.hm-cur-t{margin:0 0 4px;font:700 22px/1.25 "PT Serif",Georgia,serif;color:#2b1a14}
+.hm-cur-w{margin:0 0 14px;color:#6b5a52;font-size:15px}
+.hm-cur-f{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-top:14px}
+.hm-prog{font-size:14px;color:#6b5a52;margin-right:auto}
+.hm-prog b{color:#4E0F1A;font-size:18px}
+.hm-due{font-size:13px;color:#6b5a52}
+.hm-due.hot{color:#b3261e;font-weight:600}
+
+/* назначенные курсы */
+.hm-courses{display:flex;flex-direction:column;gap:10px}
+.hm-course{display:block;width:100%;text-align:left;padding:14px 16px;border:1px solid #eadfd3;border-radius:16px;background:#fff;cursor:pointer;font:inherit;color:inherit;transition:border-color .15s,box-shadow .15s}
+.hm-course:hover,.hm-course:focus-visible{border-color:#C2511F;box-shadow:0 4px 14px rgba(194,81,31,.12)}
+.hm-course.done{background:#faf7f3}
+.hm-ct{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.hm-ct b{font-size:15px;line-height:1.3}
+.hm-cs{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:13px;color:#7a6a62}
+
+/* быстрые курсы и новости */
+.hm-list{display:flex;flex-direction:column;gap:8px}
+.hm-qc,.hm-nw{display:flex;width:100%;text-align:left;gap:12px;padding:12px 14px;border:1px solid #eadfd3;border-radius:14px;background:#fff;cursor:pointer;font:inherit;color:inherit}
+.hm-qc:hover,.hm-nw:hover,.hm-qc:focus-visible,.hm-nw:focus-visible{border-color:#C2511F;background:#fffaf5}
+.hm-qi{flex:0 0 34px;height:34px;border-radius:50%;background:#fbe9dd;display:flex;align-items:center;justify-content:center}
+.hm-qt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.hm-qt b,.hm-nw b{font-size:14.5px;line-height:1.3}
+.hm-new{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:#C2511F;border-radius:8px;padding:2px 6px;vertical-align:middle}
+.hm-nw{flex-direction:column;gap:3px}
+.hm-nw time{font-size:12px;color:#C2511F;font-weight:600}
+
+/* рейтинг */
+.hm-rk{display:flex;align-items:center;gap:16px}
+.hm-place{flex:0 0 auto;min-width:92px;text-align:center;padding:10px 12px;border-radius:16px;background:#4E0F1A;color:#fff}
+.hm-place b{display:block;font:700 34px/1 "PT Serif",Georgia,serif}
+.hm-place span{font-size:12px;opacity:.9}
+.hm-rkt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.hm-next{margin:14px 0 0;font-size:14.5px;line-height:1.5}
+.hm-note{margin:6px 0 0}
+
+/* редактор */
+.hm-urg{display:flex;flex-direction:column;gap:10px}
+.hm-ur{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #f0d9c8;border-radius:14px;background:#fffaf5}
+.hm-ui{font-size:22px}
+.hm-ut{display:flex;flex-direction:column;flex:1;min-width:0}
+.hm-badge{min-width:28px;padding:3px 9px;border-radius:14px;background:#b3261e;color:#fff;font-weight:700;font-size:13px;text-align:center}
+.hm-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.hm-t{padding:12px 14px;border-radius:14px;background:#faf5ee;border:1px solid #eadfd3}
+.hm-t b{display:block;font:700 24px/1.1 "PT Serif",Georgia,serif;color:#4E0F1A}
+.hm-t span{font-size:12.5px;color:#7a6a62}
+.hm-t.bad b{color:#b3261e}
+.hm-sub{margin:18px 0 8px;font-size:14px;color:#4E0F1A}
+.hm-bp{display:flex;flex-direction:column;gap:12px}
+.hm-bpt{display:flex;justify-content:space-between;gap:10px;margin-bottom:5px;font-size:14px}
+.hm-bpt span{font-size:12.5px;color:#7a6a62;white-space:nowrap}
+.hm-bpt em{font-style:normal;color:#b3261e}
+.hm-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hm-a{display:flex;align-items:center;gap:10px;padding:14px;border:1px solid #eadfd3;border-radius:14px;background:#fff;cursor:pointer;font:600 14px/1.25 inherit;color:#2b1a14;text-align:left}
+.hm-a span{font-size:20px}
+.hm-a:hover,.hm-a:focus-visible{border-color:#C2511F;background:#fffaf5}
+
+@media(max-width:900px){.hm-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.hm-card{padding:18px 16px;border-radius:18px}.hm-acts{grid-template-columns:1fr}.hm-rk{flex-direction:column;align-items:flex-start}.hm-cur-t{font-size:19px}}
+
+/* «Путь Лиса» в личном кабинете: компактный блок */
+.trail-fold .trail{margin:0}
+.trail-fold .profile-fold-body{overflow-x:auto}
