@@ -1,0 +1,12 @@
+/* уведомления, всплывающие сразу, без обновления страницы */
+#live-toast{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;flex-direction:column;gap:8px;max-width:min(380px,calc(100vw - 32px))}
+#live-toast .lt{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid rgba(78,15,26,.15);border-left:4px solid var(--ac,#c2185b);border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(78,15,26,.18);animation:ltin .25s ease-out}
+#live-toast .lt-i{font-size:22px}
+#live-toast .lt-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:14px}
+#live-toast .lt-t span{color:var(--mu,#7a5b60);font-size:13px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#live-toast .btn{width:auto;min-height:34px;padding:0 14px}
+#live-toast .lt-x{background:none;border:0;font-size:20px;line-height:1;cursor:pointer;color:var(--mu,#7a5b60);padding:4px}
+@keyframes ltin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#live-toast .lt{animation:none}}
+/* руководитель не назначает обучение: чекбоксы выбора скрыты */
+body.no-assign .rem,body.no-assign #rall{display:none}
